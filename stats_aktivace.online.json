@@ -1,0 +1,28 @@
+{
+    "views": 78,
+    "clicks": 5,
+    "earned_views": 59,
+    "paid_limit": 10000,
+    "history": {
+        "2026-03-04": {
+            "views": 16,
+            "earned_views": 29,
+            "clicks": 1
+        },
+        "2026-03-05": {
+            "views": 36,
+            "earned_views": 5,
+            "clicks": 1
+        },
+        "2026-03-06": {
+            "views": 24,
+            "earned_views": 24,
+            "clicks": 2
+        },
+        "2026-03-07": {
+            "views": 2,
+            "earned_views": 1,
+            "clicks": 1
+        }
+    }
+}
